@@ -1,16 +1,31 @@
-## Hi there 👋
+# Я Рауан 👋
 
-<!--
-**rauan16/rauan16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Ученик Школы Физтех (2022–2027)
 
-Here are some ideas to get you started:
+💻 Будущий студент Computer Science
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🏆 Победитель хакатона KAIS + Parquor
+
+📈 Финалист стартап-питчей ( Educollase )
+
+🚀 Основатель UrbanFix AI
+
+🥋 Красный пояс по айкидо
+
+🚴 Увлекаюсь велоспортом
+
+## Мои проекты
+
+### UrbanFix AI
+AI-платформа для выявления и приоритизации городских проблем.
+
+Технологии:
+- Python
+- OpenCV
+- YOLO
+- Streamlit
+
+## Контакты
+
+Email: rauan.serikov77@gmail.com@gmail.com
+
