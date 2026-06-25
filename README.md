@@ -27,5 +27,5 @@ AI-платформа для выявления и приоритизации г
 
 ## Контакты
 
-Email: rauan.serikov77@gmail.com@gmail.com
+Email: rauan.serikov77@gmail.com
 
